@@ -6537,10 +6537,12 @@
     {
       "name": "OpenSkopos",
       "description": "OpenSkopos document: the decisions that a team makes before an AI agent builds the work",
-      "fileMatch": ["*.skopos.json", "*.skopos.yaml"],
-      "url": "https://openskopos.org/schema/artifact/0.1.json",
+      "fileMatch": ["*.skopos.json", "*.skopos.yaml", "*.skopos.yml"],
+      "url": "https://openskopos.org/schema/artifact/latest.json",
       "versions": {
-        "0.1": "https://openskopos.org/schema/artifact/0.1.json"
+        "0.1": "https://openskopos.org/schema/artifact/0.1.json",
+        "0.2": "https://openskopos.org/schema/artifact/0.2.json",
+        "0.3": "https://openskopos.org/schema/artifact/0.3.json"
       }
     },
     {
@@ -7570,7 +7572,7 @@
         "**/resume.yml",
         "**/*.resume.yml"
       ],
-      "url": "https://fastly.jsdelivr.net/gh/jsonresume/resume-schema@v1.0.0/schema.json",
+      "url": "https://jsonresume.org/schema.json",
       "versions": {
         "1.0.0": "https://fastly.jsdelivr.net/gh/jsonresume/resume-schema@v1.0.0/schema.json"
       }
@@ -10440,6 +10442,18 @@
         "v0.6": "https://fastly.jsdelivr.net/gh/serverlessworkflow/specification@0.6.x/schema/workflow.json",
         "v0.5": "https://fastly.jsdelivr.net/gh/serverlessworkflow/specification@0.5.x/schema/workflow.json"
       }
+    },
+    {
+      "name": "ShipStatic",
+      "description": "ShipStatic site configuration file. Documentation: https://docs.shipstatic.com/ship-json",
+      "fileMatch": [
+        "**/public/ship.json",
+        "**/dist/ship.json",
+        "**/build/ship.json",
+        "**/out/ship.json",
+        "**/_site/ship.json"
+      ],
+      "url": "https://docs.shipstatic.com/ship.schema.json"
     },
     {
       "name": "Shopware 6 Configuration",
