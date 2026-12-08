@@ -4,7 +4,7 @@
   "schemas": [
     {
       "name": "AI Policy",
-      "description": "AI contribution policy configuration for software repositories (ai-policy-kit)",
+      "description": "AI contribution policy configuration for software repositories (declared, ai-policy-kit)",
       "fileMatch": [
         "ai-policy.yml",
         "ai-policy.yaml",
@@ -13,7 +13,7 @@
         "**/.github/ai-policy.yaml",
         "**/.github/ai-policy.json"
       ],
-      "url": "https://fastly.jsdelivr.net/gh/thanhtrieunguyen/ai-policy-kit@main/schema/v0.1/ai-policy.schema.json"
+      "url": "https://www.schemastore.org/ai-policy.json"
     },
     {
       "name": "Wirdigen Protocol Description",
@@ -512,7 +512,7 @@
       "name": "aibench",
       "description": "aibench config (aibench.yaml): endpoint profiles and the prompt sets tested against them",
       "fileMatch": ["aibench.yaml"],
-      "url": "https://fastly.jsdelivr.net/gh/petrsx/aibench@main/schema/aibench.schema.json"
+      "url": "https://fastly.jsdelivr.net/gh/azxmod/aibench@main/schema/aibench.schema.json"
     },
     {
       "name": "AIConfig",
@@ -1282,6 +1282,66 @@
       "url": "https://lando-community.github.io/lando-spec/landofile-spec.json"
     },
     {
+      "name": "Lastro config",
+      "description": "Lastro project config: test levels, commands, conditions, each requirement type's flow and the gate",
+      "fileMatch": ["**/.lastro/lastro.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/config.schema.json"
+    },
+    {
+      "name": "Lastro decision",
+      "description": "A decision exported by Lastro",
+      "fileMatch": ["**/.lastro/decisions/DEC-*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/decision.schema.json"
+    },
+    {
+      "name": "Lastro design",
+      "description": "The design system exported by Lastro",
+      "fileMatch": ["**/.lastro/design.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/design.schema.json"
+    },
+    {
+      "name": "Lastro diagram",
+      "description": "A diagram exported by Lastro",
+      "fileMatch": ["**/.lastro/diagrams/*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/diagram.schema.json"
+    },
+    {
+      "name": "Lastro glossary",
+      "description": "The glossary exported by Lastro",
+      "fileMatch": ["**/.lastro/glossary.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/glossary.schema.json"
+    },
+    {
+      "name": "Lastro incident",
+      "description": "An incident exported by Lastro",
+      "fileMatch": ["**/.lastro/incidents/INC-*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/incident.schema.json"
+    },
+    {
+      "name": "Lastro package",
+      "description": "A package of requirements exported by Lastro",
+      "fileMatch": ["**/.lastro/packages/PKG-*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/package.schema.json"
+    },
+    {
+      "name": "Lastro question",
+      "description": "A question exported by Lastro",
+      "fileMatch": ["**/.lastro/questions/Q-*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/question.schema.json"
+    },
+    {
+      "name": "Lastro requirement",
+      "description": "A requirement exported by Lastro, with its acceptance criteria and linked tests",
+      "fileMatch": ["**/.lastro/requirements/REQ-*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/requirement.schema.json"
+    },
+    {
+      "name": "Lastro source",
+      "description": "A source document exported by Lastro",
+      "fileMatch": ["**/.lastro/sources/SRC-*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/srnakyo/lastro@main/packages/shared/schemas/source.schema.json"
+    },
+    {
       "name": "latexindent configuration",
       "description": "Configuration file for latexindent",
       "fileMatch": ["latexindent.yaml", ".latexindent.yaml"],
@@ -1933,6 +1993,12 @@
         "0.1": "https://opencausal.org/causaljson/0.1/causaljson.schema.json",
         "0.2": "https://opencausal.org/causaljson/0.2/causaljson.schema.json"
       }
+    },
+    {
+      "name": "cdxgen",
+      "description": "cdxgen CycloneDX SBOM generator project configuration file. Documentation: https://cdxgen.github.io/cdxgen/#/ADVANCED?id=configuration-files",
+      "fileMatch": [".cdxgenrc", ".cdxgen.json", ".cdxgen.yml", ".cdxgen.yaml"],
+      "url": "https://www.schemastore.org/cdxgen.json"
     },
     {
       "name": "Changie",
@@ -5347,6 +5413,12 @@
       "url": "https://www.krakend.io/schema/krakend.json"
     },
     {
+      "name": "Krill",
+      "description": "Krill RPKI Certificate Authority configuration file. Documentation: https://krill.docs.nlnetlabs.nl/en/stable/config.html",
+      "fileMatch": ["krill.conf", "krillta.conf"],
+      "url": "https://www.schemastore.org/krill.json"
+    },
+    {
       "name": "Datadog Continuous Testing",
       "description": "Datadog Continuous Testing Configuration file",
       "fileMatch": ["*.synthetics.json"],
@@ -5675,11 +5747,12 @@
     },
     {
       "name": "MARD (Music AI Rights Declaration)",
-      "description": "MARD 0.2 bundle or single-work proof: a signed, dated declaration by a music rights holder on AI training and data mining of their works. Specification: https://musicairegister.org/mard/0.2/",
+      "description": "MARD 0.2 or 0.3 bundle or single-work proof: a signed, dated declaration by a music rights holder on AI training and data mining of their works. Specification: https://musicairegister.org/mard/0.3/",
       "fileMatch": ["*.mard.json"],
-      "url": "https://musicairegister.org/mard/0.2/schema.json",
+      "url": "https://musicairegister.org/mard/0.3/schema.json",
       "versions": {
-        "0.2": "https://musicairegister.org/mard/0.2/schema.json"
+        "0.2": "https://musicairegister.org/mard/0.2/schema.json",
+        "0.3": "https://musicairegister.org/mard/0.3/schema.json"
       }
     },
     {
@@ -7709,6 +7782,12 @@
         "custom_modes.yml"
       ],
       "url": "https://www.schemastore.org/roomodes.json"
+    },
+    {
+      "name": "Rotonda",
+      "description": "Rotonda BGP engine configuration file. Documentation: https://rotonda.docs.nlnetlabs.nl/en/stable/configuration.html",
+      "fileMatch": ["rotonda.conf"],
+      "url": "https://www.schemastore.org/rotonda.json"
     },
     {
       "name": "runny",
@@ -9805,6 +9884,12 @@
       "description": "The Node.js configuration file",
       "fileMatch": ["node.config.json"],
       "url": "https://nodejs.org/docs/latest/node-config-schema.json"
+    },
+    {
+      "name": "Nogon",
+      "description": "Nogon (formerly Hister) browsing history search engine configuration file. Documentation: https://nogon.eu/docs/configuration",
+      "fileMatch": ["**/nogon/config.yml", "**/hister/config.yml", ".histerrc"],
+      "url": "https://www.schemastore.org/nogon.json"
     },
     {
       "name": "now",
