@@ -6610,6 +6610,8 @@
       "fileMatch": ["*.odcs.yaml", "*.odcs.yml"],
       "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-latest.json",
       "versions": {
+        "v3.2.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.2.0.json",
+        "v3.1.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.1.0.json",
         "v3.0.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.2.json",
         "v3.0.1": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.1.json",
         "v3.0.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.0.json",
@@ -6622,7 +6624,27 @@
       "fileMatch": ["*.odps.yaml", "*.odps.yml"],
       "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-product-standard@main/schema/odps-json-schema-latest.json",
       "versions": {
+        "v1.1.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.1.0.json",
+        "v1.0.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.0.0.json",
         "v0.9.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v0.9.0.json"
+      }
+    },
+    {
+      "name": "Open Observability Results Standard (OORS)",
+      "description": "Open Observability Results Standard descriptor file, from the Bitol project at The Linux Foundation",
+      "fileMatch": ["*.oors.yaml", "*.oors.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-observability-results-standard@main/schema/oors-json-schema-latest.json",
+      "versions": {
+        "v0.8.1": "https://github.com/bitol-io/open-observability-results-standard/blob/main/schema/oors-json-schema-v0.8.1.json"
+      }
+    },
+    {
+      "name": "Open Maturity Model Standard (OMMS)",
+      "description": "Open Maturity Model Standard descriptor file, from the Bitol project at The Linux Foundation",
+      "fileMatch": ["*.omms.yaml", "*.omms.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-maturity-model-standard@main/schema/omms-json-schema-latest.json",
+      "versions": {
+        "v0.2.2": "https://github.com/bitol-io/open-maturity-model-standard/blob/main/schema/omms-json-schema-v0.2.2.json"
       }
     },
     {
@@ -10157,7 +10179,7 @@
       "name": "Gradle Enterprise",
       "description": "Gradle Enterprise configuration",
       "fileMatch": ["*gradle-enterprise.yml", "*gradle-enterprise.yaml"],
-      "url": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-17.json",
+      "url": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-18.json",
       "versions": {
         "1.0": "https://docs.gradle.com/develocity/helm-admin/schema/gradle-enterprise-config-schema-1.json",
         "2.0": "https://docs.gradle.com/develocity/helm-admin/schema/gradle-enterprise-config-schema-2.json",
@@ -10175,7 +10197,8 @@
         "14.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-14.json",
         "15.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-15.json",
         "16.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-16.json",
-        "17.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-17.json"
+        "17.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-17.json",
+        "18.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-18.json"
       }
     },
     {
@@ -12758,24 +12781,26 @@
       "name": "cfgd Config",
       "description": "cfgd root configuration file (cfgd.yaml)",
       "fileMatch": ["cfgd.yaml", "cfgd.yml"],
-      "url": "https://www.schemastore.org/cfgd-config-0.12.0.json",
+      "url": "https://www.schemastore.org/cfgd-config-0.12.1.json",
       "versions": {
         "0.5.0": "https://www.schemastore.org/cfgd-config-0.5.0.json",
         "0.10.0": "https://www.schemastore.org/cfgd-config-0.10.0.json",
         "0.11.0": "https://www.schemastore.org/cfgd-config-0.11.0.json",
-        "0.12.0": "https://www.schemastore.org/cfgd-config-0.12.0.json"
+        "0.12.0": "https://www.schemastore.org/cfgd-config-0.12.0.json",
+        "0.12.1": "https://www.schemastore.org/cfgd-config-0.12.1.json"
       }
     },
     {
       "name": "cfgd Module",
       "description": "cfgd Module definition document",
       "fileMatch": ["**/modules/*/module.yaml"],
-      "url": "https://www.schemastore.org/cfgd-module-0.12.0.json",
+      "url": "https://www.schemastore.org/cfgd-module-0.12.1.json",
       "versions": {
         "0.5.0": "https://www.schemastore.org/cfgd-module-0.5.0.json",
         "0.10.0": "https://www.schemastore.org/cfgd-module-0.10.0.json",
         "0.11.0": "https://www.schemastore.org/cfgd-module-0.11.0.json",
-        "0.12.0": "https://www.schemastore.org/cfgd-module-0.12.0.json"
+        "0.12.0": "https://www.schemastore.org/cfgd-module-0.12.0.json",
+        "0.12.1": "https://www.schemastore.org/cfgd-module-0.12.1.json"
       }
     },
     {
@@ -12786,24 +12811,26 @@
         "**/profiles/*.yaml",
         "**/profiles/*.yml"
       ],
-      "url": "https://www.schemastore.org/cfgd-profile-0.12.0.json",
+      "url": "https://www.schemastore.org/cfgd-profile-0.12.1.json",
       "versions": {
         "0.5.0": "https://www.schemastore.org/cfgd-profile-0.5.0.json",
         "0.10.0": "https://www.schemastore.org/cfgd-profile-0.10.0.json",
         "0.11.0": "https://www.schemastore.org/cfgd-profile-0.11.0.json",
-        "0.12.0": "https://www.schemastore.org/cfgd-profile-0.12.0.json"
+        "0.12.0": "https://www.schemastore.org/cfgd-profile-0.12.0.json",
+        "0.12.1": "https://www.schemastore.org/cfgd-profile-0.12.1.json"
       }
     },
     {
       "name": "cfgd ConfigSource",
       "description": "cfgd multi-source configuration manifest (cfgd-source.yaml)",
       "fileMatch": ["cfgd-source.yaml", "cfgd-source.yml"],
-      "url": "https://www.schemastore.org/cfgd-configsource-0.12.0.json",
+      "url": "https://www.schemastore.org/cfgd-configsource-0.12.1.json",
       "versions": {
         "0.5.0": "https://www.schemastore.org/cfgd-configsource-0.5.0.json",
         "0.10.0": "https://www.schemastore.org/cfgd-configsource-0.10.0.json",
         "0.11.0": "https://www.schemastore.org/cfgd-configsource-0.11.0.json",
-        "0.12.0": "https://www.schemastore.org/cfgd-configsource-0.12.0.json"
+        "0.12.0": "https://www.schemastore.org/cfgd-configsource-0.12.0.json",
+        "0.12.1": "https://www.schemastore.org/cfgd-configsource-0.12.1.json"
       }
     },
     {
