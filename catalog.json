@@ -16,6 +16,12 @@
       "url": "https://www.schemastore.org/ai-policy.json"
     },
     {
+      "name": "Autotouch",
+      "description": "Configuration file for the Autotouch AI CLI, SDKs, and developer integrations",
+      "fileMatch": ["autotouch.json", ".autotouch.json"],
+      "url": "https://fastly.jsdelivr.net/gh/Autotouch-AI/autotouch-go@main/schema/autotouch.schema.json"
+    },
+    {
       "name": "Wirdigen Protocol Description",
       "description": "Wirdigen protocol description, generated into a Wireshark Lua dissector",
       "fileMatch": ["*.wirdigen.yaml"],
@@ -3435,6 +3441,12 @@
       "url": "https://www.schemastore.org/dust.json"
     },
     {
+      "name": "dutctl",
+      "description": "dutctl device-under-test agent (dutagent) configuration file. Documentation: https://github.com/BlindspotSoftware/dutctl/blob/main/docs/dutagent-config.md",
+      "fileMatch": ["dutctl.yaml", "dutctl.yml"],
+      "url": "https://www.schemastore.org/dutctl.json"
+    },
+    {
       "name": "dvc.yaml",
       "description": "dvc.yaml file",
       "fileMatch": ["dvc.yaml"],
@@ -4939,6 +4951,12 @@
       "url": "https://fastly.jsdelivr.net/gh/xaaha/hulak@refs/heads/main/assets/schema.json"
     },
     {
+      "name": "i18n-gates",
+      "description": "i18n-gates configuration file: translation, constants and accessibility checks",
+      "fileMatch": ["i18n-gates.toml"],
+      "url": "https://fastly.jsdelivr.net/gh/bakissalabs/i18n-gates@main/schema/i18n-gates.schema.json"
+    },
+    {
       "name": "IBM Zapp document",
       "description": "IBM Z APPlication configuration file for IBM zDevOps development tools such as Z Open Editor",
       "fileMatch": ["zapp.yaml", "zapp.yml", "zapp.json"],
@@ -5605,6 +5623,18 @@
       "description": "Liferay Client Extension Definition File",
       "fileMatch": ["client-extension.yaml"],
       "url": "https://fastly.jsdelivr.net/gh/liferay/liferay-portal@master/modules/sdk/gradle-plugins-workspace/src/main/resources/schemas/client-extension.schema.json"
+    },
+    {
+      "name": "Lightdash chart",
+      "description": "Lightdash chart as code",
+      "fileMatch": ["**/lightdash/charts/*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/lightdash/lightdash@main/packages/common/src/schemas/json/chart-as-code-1.0.json"
+    },
+    {
+      "name": "Lightdash dashboard",
+      "description": "Lightdash dashboard as code",
+      "fileMatch": ["**/lightdash/dashboards/*.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/lightdash/lightdash@main/packages/common/src/schemas/json/dashboard-as-code-1.0.json"
     },
     {
       "name": "linkinator.config.json",
@@ -7004,6 +7034,12 @@
       "url": "https://www.schemastore.org/paper-plugin.json"
     },
     {
+      "name": "pairrun",
+      "description": "pairrun configuration file, for performance checks on pull requests",
+      "fileMatch": ["pairrun.yml"],
+      "url": "https://fastly.jsdelivr.net/gh/abhinav077/pairrun@main/schema/pairrun.schema.json"
+    },
+    {
       "name": "PDM",
       "description": "A modern Python package and dependency manager supporting the latest PEP standard (pdm.toml config file)",
       "fileMatch": ["pdm.toml"],
@@ -8008,6 +8044,12 @@
       "description": "Auditable release-readiness evidence bundle produced by the Secure SDLC Evidence Collector",
       "fileMatch": ["**/*.evidence-bundle.json"],
       "url": "https://www.schemastore.org/evidence-bundle.json"
+    },
+    {
+      "name": "SeedKit",
+      "description": "SeedKit configuration for generating relational test data",
+      "fileMatch": ["seedkit.toml"],
+      "url": "https://seedkit.org/seedkit.schema.json"
     },
     {
       "name": "Semantic Data Fabric (SDF) file",
