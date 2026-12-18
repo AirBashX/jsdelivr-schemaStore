@@ -328,7 +328,7 @@
     {
       "name": "Aerleon Policy",
       "description": "Aerleon policy file",
-      "fileMatch": ["**/policies/**/*.yaml"],
+      "fileMatch": ["**/policies/pol/*.yaml", "**/policies/includes/*.yaml"],
       "url": "https://fastly.jsdelivr.net/gh/aerleon/aerleon@main/schemas/aerleon-policies.schema.json"
     },
     {
@@ -833,13 +833,14 @@
       "name": "Aurora Agile Meta-Framework",
       "description": "Yaml for Aurora Agile Meta-Framework",
       "fileMatch": ["**/blueprint/*/*.module.yaml"],
-      "url": "https://www.schemastore.org/aurora-2.0.json",
+      "url": "https://www.schemastore.org/aurora-3.0.json",
       "versions": {
         "1.0": "https://www.schemastore.org/aurora-1.0.json",
         "1.1": "https://www.schemastore.org/aurora-1.1.json",
         "1.2": "https://www.schemastore.org/aurora-1.2.json",
         "1.3": "https://www.schemastore.org/aurora-1.3.json",
-        "2.0": "https://www.schemastore.org/aurora-2.0.json"
+        "2.0": "https://www.schemastore.org/aurora-2.0.json",
+        "3.0": "https://www.schemastore.org/aurora-3.0.json"
       }
     },
     {
@@ -7453,6 +7454,12 @@
       "url": "https://www.schemastore.org/prometheus-alertmanager.json"
     },
     {
+      "name": "PromptGate",
+      "description": "PromptGate AI gateway configuration file",
+      "fileMatch": ["promptgate.yaml"],
+      "url": "https://schema.promptgate.dev/config.json"
+    },
+    {
       "name": "Promtail",
       "description": "An agent which ships the contents of local logs to a private Grafana Loki instance or Grafana Cloud",
       "fileMatch": [
@@ -8793,6 +8800,12 @@
       "description": "Tombi (\u9cf6) is a toolkit for TOML; providing a formatter/linter and language server",
       "fileMatch": ["tombi.toml", "**/tombi/config.toml"],
       "url": "https://www.schemastore.org/tombi.json"
+    },
+    {
+      "name": "Toolforge",
+      "description": "Wikimedia Toolforge tool configuration file, to configure and deploy jobs and web services",
+      "fileMatch": ["toolforge.yaml"],
+      "url": "https://gitlab.wikimedia.org/repos/cloud/toolforge/components-api/-/raw/main/openapi/tool-config-schema.json"
     },
     {
       "name": "tox",
@@ -12617,7 +12630,7 @@
         "**/.agents/permissions.json",
         "**/.agents/permissions.local.json"
       ],
-      "url": "https://fastly.jsdelivr.net/gh/Mearman/agent-permissions@main/agent-permissions.schema.json"
+      "url": "https://fastly.jsdelivr.net/gh/ExaDev/agent-permissions@main/agent-permissions.schema.json"
     },
     {
       "name": "AgentCore CLI",
