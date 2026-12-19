@@ -239,6 +239,12 @@
       "url": "https://www.schemastore.org/algovoi-compliance-receipt-v1.json"
     },
     {
+      "name": "Apiward",
+      "description": "Apiward API contract validator project configuration",
+      "fileMatch": [".apiward.yaml", ".apiward.yml", ".apiward.json"],
+      "url": "https://cdn.jsdelivr.net/npm/apiward/schema/config-v1.json"
+    },
+    {
       "name": "Application Accelerator",
       "description": "Application Accelerator for VMware Tanzu",
       "fileMatch": ["accelerator.yaml"],
@@ -363,7 +369,7 @@
       "name": ".aiproj.json",
       "description": "Settings for project analysis by the Application Inspector",
       "fileMatch": [".aiproj.json"],
-      "url": "https://www.schemastore.org/aiproj-1.12.json",
+      "url": "https://www.schemastore.org/aiproj-1.13.json",
       "versions": {
         "1.0": "https://www.schemastore.org/aiproj-1.0.json",
         "1.1": "https://www.schemastore.org/aiproj-1.1.json",
@@ -377,7 +383,8 @@
         "1.9": "https://www.schemastore.org/aiproj-1.9.json",
         "1.10": "https://www.schemastore.org/aiproj-1.10.json",
         "1.11": "https://www.schemastore.org/aiproj-1.11.json",
-        "1.12": "https://www.schemastore.org/aiproj-1.12.json"
+        "1.12": "https://www.schemastore.org/aiproj-1.12.json",
+        "1.13": "https://www.schemastore.org/aiproj-1.13.json"
       }
     },
     {
@@ -2018,6 +2025,12 @@
       "description": "Charmcraft project. Documentation: https://documentation.ubuntu.com/charmcraft/stable/",
       "fileMatch": ["charmcraft.yaml"],
       "url": "https://fastly.jsdelivr.net/gh/canonical/charmcraft@main/schema/charmcraft.json"
+    },
+    {
+      "name": "Charter Package",
+      "description": "Charter Package Format 1.0: a sealed, versioned document stating an autonomous machine's operating limits, authorizations and records",
+      "fileMatch": ["*.charter.json", "CHARTER-*.json"],
+      "url": "https://fastly.jsdelivr.net/gh/SeedMachines/charter-package-format@main/charter-package-format-1.0.schema.json"
     },
     {
       "name": "chezmoi configuration",
@@ -6665,12 +6678,12 @@
       "fileMatch": ["*.odcs.yaml", "*.odcs.yml"],
       "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-latest.json",
       "versions": {
-        "v3.2.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.2.0.json",
-        "v3.1.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.1.0.json",
-        "v3.0.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.2.json",
-        "v3.0.1": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.1.json",
-        "v3.0.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.0.json",
-        "v2.2.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v2.2.2.json"
+        "v3.2.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-v3.2.0.json",
+        "v3.1.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-v3.1.0.json",
+        "v3.0.2": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-v3.0.2.json",
+        "v3.0.1": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-v3.0.1.json",
+        "v3.0.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-v3.0.0.json",
+        "v2.2.2": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-contract-standard@main/schema/odcs-json-schema-v2.2.2.json"
       }
     },
     {
@@ -6679,9 +6692,9 @@
       "fileMatch": ["*.odps.yaml", "*.odps.yml"],
       "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-product-standard@main/schema/odps-json-schema-latest.json",
       "versions": {
-        "v1.1.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.1.0.json",
-        "v1.0.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.0.0.json",
-        "v0.9.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v0.9.0.json"
+        "v1.1.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-product-standard@main/schema/odps-json-schema-v1.1.0.json",
+        "v1.0.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-product-standard@main/schema/odps-json-schema-v1.0.0.json",
+        "v0.9.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-product-standard@main/schema/odps-json-schema-v0.9.0.json"
       }
     },
     {
@@ -6690,7 +6703,7 @@
       "fileMatch": ["*.oors.yaml", "*.oors.yml"],
       "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-observability-results-standard@main/schema/oors-json-schema-latest.json",
       "versions": {
-        "v0.8.1": "https://github.com/bitol-io/open-observability-results-standard/blob/main/schema/oors-json-schema-v0.8.1.json"
+        "v0.8.1": "https://fastly.jsdelivr.net/gh/bitol-io/open-observability-results-standard@main/schema/oors-json-schema-v0.8.1.json"
       }
     },
     {
@@ -6699,7 +6712,7 @@
       "fileMatch": ["*.omms.yaml", "*.omms.yml"],
       "url": "https://fastly.jsdelivr.net/gh/bitol-io/open-maturity-model-standard@main/schema/omms-json-schema-latest.json",
       "versions": {
-        "v0.2.2": "https://github.com/bitol-io/open-maturity-model-standard/blob/main/schema/omms-json-schema-v0.2.2.json"
+        "v0.2.2": "https://fastly.jsdelivr.net/gh/bitol-io/open-maturity-model-standard@main/schema/omms-json-schema-v0.2.2.json"
       }
     },
     {
@@ -7481,6 +7494,12 @@
       "description": "publiccode.yml",
       "fileMatch": ["publiccode.yml"],
       "url": "https://www.schemastore.org/publiccode.json"
+    },
+    {
+      "name": "Public Sign (_pubsign) Discovery Document",
+      "description": "DNS-anchored cryptographic JWKS and discovery document served at /.well-known/pubsign (IETF draft-heggie-pubsign)",
+      "fileMatch": ["**/.well-known/pubsign", "**/.well-known/pubsign.json"],
+      "url": "https://pubsign.org/schemas/pubsign-v1.json"
     },
     {
       "name": "pubspec.yaml",
@@ -10613,7 +10632,12 @@
     {
       "name": "fulibWorkflows",
       "description": "fulibWorkflows",
-      "fileMatch": ["*.es.yaml", "*.es.yml"],
+      "fileMatch": [
+        "**/src/gen/resources/**/*.es.yaml",
+        "**/src/gen/resources/**/*.es.yml",
+        "**/src/main/resources/examples/*.es.yaml",
+        "**/src/main/resources/examples/*.es.yml"
+      ],
       "url": "https://fastly.jsdelivr.net/gh/fujaba/fulibWorkflows@main/schemas/fulibWorkflows.schema.json"
     },
     {
@@ -12980,11 +13004,11 @@
     {
       "name": "HULL - Helm Uniform Layer Library",
       "description": "Configuration options for HULL based Helm charts",
-      "url": "https://github.com/vidispine/hull/blob/main/hull/values.schema.json",
+      "url": "https://github.com/vidispine/hull/raw/main/hull/values.schema.json",
       "versions": {
-        "1.34": "https://github.com/vidispine/hull/blob/release-1.34/hull/values.schema.json",
-        "1.35": "https://github.com/vidispine/hull/blob/release-1.35/hull/values.schema.json",
-        "1.36": "https://github.com/vidispine/hull/blob/release-1.36/hull/values.schema.json"
+        "1.34": "https://github.com/vidispine/hull/raw/release-1.34/hull/values.schema.json",
+        "1.35": "https://github.com/vidispine/hull/raw/release-1.35/hull/values.schema.json",
+        "1.36": "https://github.com/vidispine/hull/raw/release-1.36/hull/values.schema.json"
       }
     },
     {
@@ -13068,6 +13092,12 @@
       "description": "Allstar Scorecard policy configuration",
       "fileMatch": [],
       "url": "https://www.schemastore.org/allstar-scorecard.json"
+    },
+    {
+      "name": "Allstar Secret Scanning",
+      "description": "Allstar secret scanning policy configuration",
+      "fileMatch": [],
+      "url": "https://www.schemastore.org/allstar-secret-scanning.json"
     },
     {
       "name": "Allstar Security",
