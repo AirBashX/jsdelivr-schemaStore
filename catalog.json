@@ -3,6 +3,12 @@
   "version": 1,
   "schemas": [
     {
+      "name": "Battlegrounds Creation Format (BGCF)",
+      "description": "A designed machine: triangle geometry, materials, per-part transforms and components declaring what each part physically is",
+      "fileMatch": ["*.bgcf.json"],
+      "url": "https://sicolistudios.com/format/schema/bgcf-v2.schema.json"
+    },
+    {
       "name": "AI Policy",
       "description": "AI contribution policy configuration for software repositories (declared, ai-policy-kit)",
       "fileMatch": [
@@ -7818,6 +7824,12 @@
       "description": "Windows App localization file",
       "fileMatch": ["*.resjson"],
       "url": "https://www.schemastore.org/resjson.json"
+    },
+    {
+      "name": "RTP disclosure (open-rtp-spec)",
+      "description": "RTP disclosure file of a licensed online casino, served at /.well-known/rtp-disclosure.json (draft 0.1)",
+      "fileMatch": ["**/.well-known/rtp-disclosure.json"],
+      "url": "https://fastly.jsdelivr.net/gh/slotaudit/open-rtp-spec@main/schema/rtp-disclosure.schema.json"
     },
     {
       "name": "Rubocop",
