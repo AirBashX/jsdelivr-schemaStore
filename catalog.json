@@ -759,6 +759,18 @@
       "url": "https://archival.dev/schemas/archival_template.schema.json"
     },
     {
+      "name": "arduino-cli.yaml",
+      "description": "Arduino CLI configuration file",
+      "fileMatch": ["arduino-cli.yaml"],
+      "url": "https://fastly.jsdelivr.net/gh/arduino/arduino-cli@master/internal/cli/configuration/configuration.schema.json"
+    },
+    {
+      "name": "Arduino sketch project file",
+      "description": "Build profiles and default Arduino CLI flags for an Arduino sketch",
+      "fileMatch": ["sketch.yaml", "sketch.yml"],
+      "url": "https://www.schemastore.org/arduino-sketch.json"
+    },
+    {
       "name": "Argo CD",
       "description": "Argo CD base resources",
       "url": "https://fastly.jsdelivr.net/gh/argoproj/argo-schema-generator@main/schema/argo_cd_kustomize_schema.json"
@@ -1408,6 +1420,12 @@
       "description": "FasterCI repository configuration file",
       "fileMatch": ["**/.fasterci/config.yaml"],
       "url": "https://fasterci.com/config.schema.json"
+    },
+    {
+      "name": "fastfetch",
+      "description": "Configuration file for fastfetch, a system information tool",
+      "fileMatch": ["**/fastfetch/config.jsonc"],
+      "url": "https://fastly.jsdelivr.net/gh/fastfetch-cli/fastfetch@dev/doc/json_schema.json"
     },
     {
       "name": "Fatou",
@@ -5894,6 +5912,12 @@
       "url": "https://fastly.jsdelivr.net/gh/MCDReforged/schema@master/schemas/mcdreforged-link-directory-plugin.json"
     },
     {
+      "name": "mConfig schema",
+      "description": "mConfig schema file: keys, types, defaults and validation rules of an mConfig configuration",
+      "fileMatch": ["*.mconfig-schema.json"],
+      "url": "https://meta-bit.github.io/mconfig/schemas/mconfig-schema.meta.json"
+    },
+    {
       "name": "A micro editor config",
       "description": "A micro editor config",
       "fileMatch": ["**/micro/settings.json"],
@@ -7130,6 +7154,12 @@
       "url": "https://www.schemastore.org/pdm.json"
     },
     {
+      "name": "Periphery",
+      "description": "Configuration file for Periphery, a tool that finds unused code in Swift projects",
+      "fileMatch": [".periphery.yml"],
+      "url": "https://www.schemastore.org/periphery.json"
+    },
+    {
       "name": "pgap_yaml_input_reader",
       "description": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP) input metadata (submol) JSON/YAML configuration file",
       "fileMatch": ["submol*.json", "submol*.yml", "submol*.yaml"],
@@ -7945,6 +7975,12 @@
       }
     },
     {
+      "name": "Robot Skill Spec",
+      "description": "Robot Skill Spec manifest: what a robot skill or driver needs, what it provides and how it was tested",
+      "fileMatch": ["robot_skill.yaml"],
+      "url": "https://exokern.github.io/robot-skill-spec/schema/robot_skill.schema.json"
+    },
+    {
       "name": "Rockcraft",
       "description": "Rockcraft project. Documentation: https://documentation.ubuntu.com/rockcraft/stable/",
       "fileMatch": ["rockcraft.yaml"],
@@ -7966,6 +8002,12 @@
       "description": "Rotonda BGP engine configuration file. Documentation: https://rotonda.docs.nlnetlabs.nl/en/stable/configuration.html",
       "fileMatch": ["rotonda.conf"],
       "url": "https://www.schemastore.org/rotonda.json"
+    },
+    {
+      "name": "Rovo CLI MCP",
+      "description": "Model Context Protocol server configuration for Atlassian Rovo CLI",
+      "fileMatch": ["**/.rovo/mcp.json"],
+      "url": "https://www.schemastore.org/rovo-cli-mcp.json"
     },
     {
       "name": "runny",
@@ -13330,6 +13372,12 @@
       "description": "Creduent cryptographic identity document (creduent.json) for autonomous AI agents",
       "fileMatch": ["creduent.json", "**/.well-known/creduent.json"],
       "url": "https://fastly.jsdelivr.net/gh/Idevsec/creduent@main/schemas/agent.schema.json"
+    },
+    {
+      "name": "nagi",
+      "description": "nagi configuration file",
+      "fileMatch": ["nagi.toml", ".nagi.toml"],
+      "url": "https://fastly.jsdelivr.net/gh/nagi-sql/nagi-sql@refs/heads/main/jsonschema/nagi.json"
     },
     {
       "name": "Forgejo Action",
