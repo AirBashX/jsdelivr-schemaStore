@@ -1042,6 +1042,7 @@
       "url": "https://fastly.jsdelivr.net/gh/ClementTsang/bottom@main/schema/v0.10/bottom.json",
       "versions": {
         "nightly": "https://fastly.jsdelivr.net/gh/ClementTsang/bottom@main/schema/nightly/bottom.json",
+        "0.16.0": "https://fastly.jsdelivr.net/gh/ClementTsang/bottom@main/schema/v0.16.0/bottom.json",
         "0.15.0": "https://fastly.jsdelivr.net/gh/ClementTsang/bottom@main/schema/v0.15.0/bottom.json",
         "0.14.9": "https://fastly.jsdelivr.net/gh/ClementTsang/bottom@main/schema/v0.14.9/bottom.json",
         "0.14.7": "https://fastly.jsdelivr.net/gh/ClementTsang/bottom@main/schema/v0.14.7/bottom.json",
@@ -1513,9 +1514,9 @@
     },
     {
       "name": "Frogbot Config",
-      "description": "The Frogbot configuration required to scan Git repositories",
+      "description": "Frogbot v2 configuration for scanning Git repositories",
       "fileMatch": ["frogbot-config.yml"],
-      "url": "https://fastly.jsdelivr.net/gh/jfrog/frogbot@master/schema/frogbot-schema.json"
+      "url": "https://fastly.jsdelivr.net/gh/jfrog/frogbot@v2_main/schema/frogbot-schema.json"
     },
     {
       "name": ".asmdef",
@@ -2344,6 +2345,12 @@
       }
     },
     {
+      "name": "DADL",
+      "description": "DADL (Dunkel API Description Language) file, describes a REST API as MCP tools for LLM agents (used by ToolMesh)",
+      "fileMatch": ["*.dadl"],
+      "url": "https://www.dadl.ai/schema/v0.2.json"
+    },
+    {
       "name": "Dark Factory consumer config",
       "description": "Unified darkfactory.yaml for the Cerebe / Dark Factory CLI (doctrine, deny, hooks, MCP, critics, policy)",
       "fileMatch": ["darkfactory.yaml", "darkfactory.yml"],
@@ -2945,6 +2952,12 @@
       "description": "AWS SAM CLI samconfig configuration file",
       "fileMatch": ["samconfig.toml", "samconfig.yaml", "samconfig.yml"],
       "url": "https://fastly.jsdelivr.net/gh/aws/aws-sam-cli@master/schema/samcli.json"
+    },
+    {
+      "name": "AWS IoT Greengrass GDK CLI configuration",
+      "description": "Configuration file for the AWS IoT Greengrass Development Kit (GDK) CLI",
+      "fileMatch": ["gdk-config.json"],
+      "url": "https://fastly.jsdelivr.net/gh/aws-greengrass/aws-greengrass-gdk-cli@main/gdk/static/config_schema.json"
     },
     {
       "name": "Landing Zone Accelerator on AWS - Accounts Config",
@@ -3923,7 +3936,7 @@
       "name": "electron-builder configuration file",
       "description": "electron-build configuration file",
       "fileMatch": ["electron-builder.json"],
-      "url": "https://www.schemastore.org/electron-builder.json"
+      "url": "https://unpkg.com/app-builder-lib/scheme.json"
     },
     {
       "name": "evcc.yaml",
@@ -4084,7 +4097,7 @@
     {
       "name": "F-Droid Data metadata",
       "description": "F-Droid Data app metadata files",
-      "fileMatch": ["**/metadata/*.yml"],
+      "fileMatch": ["**/metadata/?*.?*.yml"],
       "url": "https://gitlab.com/fdroid/fdroiddata/-/raw/master/schemas/metadata.json"
     },
     {
@@ -5045,6 +5058,12 @@
       "description": "Ory Hydra configuration file",
       "fileMatch": ["hydra.json", "hydra.yml", "hydra.yaml", "hydra.toml"],
       "url": "https://fastly.jsdelivr.net/gh/ory/hydra@master/.schema/version.schema.json"
+    },
+    {
+      "name": "Hydrometer",
+      "description": "Hydrometer design system adoption config",
+      "fileMatch": ["ds-scanner.config.json"],
+      "url": "https://hydrometer-ds.com/schemas/config.v1.json"
     },
     {
       "name": "Hyperfoil benchmark configuration",
@@ -6179,7 +6198,7 @@
       "name": "mrdocs.yml",
       "description": "MrDocs configuration file",
       "fileMatch": ["mrdocs.yml"],
-      "url": "https://fastly.jsdelivr.net/gh/cppalliance/mrdocs@refs/heads/master/docs/mrdocs.schema.json"
+      "url": "https://fastly.jsdelivr.net/gh/cppalliance/mrdocs@refs/heads/master/docs/modules/ROOT/attachments/schemas/config/mrdocs.schema.json"
     },
     {
       "name": "MLOS Config (*.mlos.jsonc, *.mlos.json5, *.mlos.json)",
@@ -6808,6 +6827,12 @@
       "description": "OPF finding library or engagement export (*.opf.json): portable penetration test findings",
       "fileMatch": ["*.opf.json"],
       "url": "https://cairnsecurity.com/opf/schema/opf-1.1.schema.json"
+    },
+    {
+      "name": "Open Race Record (ORR)",
+      "description": "Race results, seasons, standings and related racing records",
+      "fileMatch": ["*.orr.json"],
+      "url": "https://robertgentel.github.io/open-race-record/schema/orr.schema.json"
     },
     {
       "name": "OpenSRM",
@@ -7724,7 +7749,12 @@
     {
       "name": "Rattler-build",
       "description": "Rattler-build recipe",
-      "fileMatch": ["recipe.yaml", "recipe.yml"],
+      "fileMatch": [
+        "**/recipe/recipe.yaml",
+        "**/recipe/recipe.yml",
+        "**/recipes/*/recipe.yaml",
+        "**/recipes/*/recipe.yml"
+      ],
       "url": "https://fastly.jsdelivr.net/gh/prefix-dev/recipe-format@main/schema.json"
     },
     {
@@ -10188,7 +10218,12 @@
         ".neoload.yml",
         ".neoload.json"
       ],
-      "url": "https://fastly.jsdelivr.net/gh/Neotys-Labs/neoload-cli@master/resources/as-code.latest.schema.json"
+      "url": "https://fastly.jsdelivr.net/gh/Neotys-Labs/neoload-models@v3/schemas/v3.2/as-code.schema.json",
+      "versions": {
+        "3.0": "https://fastly.jsdelivr.net/gh/Neotys-Labs/neoload-models@v3/schemas/v3.0/as-code.schema.json",
+        "3.1": "https://fastly.jsdelivr.net/gh/Neotys-Labs/neoload-models@v3/schemas/v3.1/as-code.schema.json",
+        "3.2": "https://fastly.jsdelivr.net/gh/Neotys-Labs/neoload-models@v3/schemas/v3.2/as-code.schema.json"
+      }
     },
     {
       "name": "release drafter",
