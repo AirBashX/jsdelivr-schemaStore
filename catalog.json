@@ -2242,7 +2242,10 @@
     {
       "name": "Claude Code Settings",
       "description": "Configuration file for Claude Code",
-      "fileMatch": ["**/.claude/settings.json"],
+      "fileMatch": [
+        "**/.claude/settings.json",
+        "**/.claude/settings.local.json"
+      ],
       "url": "https://www.schemastore.org/claude-code-settings.json"
     },
     {
@@ -2513,6 +2516,18 @@
         "**/.deploystack/config.yaml"
       ],
       "url": "https://cdnx.deploystack.io/schema/config.yml.json"
+    },
+    {
+      "name": "Depot",
+      "description": "Depot project configuration file",
+      "fileMatch": ["depot.json", "depot.yml", "depot.yaml"],
+      "url": "https://www.schemastore.org/depot.json"
+    },
+    {
+      "name": "Depot CI Workflow",
+      "description": "YAML Depot CI workflow",
+      "fileMatch": ["**/.depot/workflows/*.yml", "**/.depot/workflows/*.yaml"],
+      "url": "https://www.schemastore.org/depot-ci-workflow.json"
     },
     {
       "name": "Design Tokens Community Group format",
@@ -3369,7 +3384,13 @@
     {
       "name": "dockerd.json",
       "description": "Docker daemon configuration",
-      "fileMatch": ["dockerd.json", "docker.json"],
+      "fileMatch": [
+        "dockerd.json",
+        "docker.json",
+        "**/docker/daemon.json",
+        "**/.docker/daemon.json",
+        "**/docker/config/daemon.json"
+      ],
       "url": "https://www.schemastore.org/dockerd.json"
     },
     {
@@ -4254,7 +4275,7 @@
       "name": "Knative Functions - func.yaml",
       "description": "Knative Functions func.yaml files",
       "fileMatch": ["func.yaml"],
-      "url": "https://fastly.jsdelivr.net/gh/knative/func@latest-release/schema/func_yaml-schema.json",
+      "url": "https://fastly.jsdelivr.net/gh/knative/func@main/schema/func_yaml-schema.json",
       "versions": {
         "1.7": "https://fastly.jsdelivr.net/gh/knative/func@release-1.7/schema/func_yaml-schema.json",
         "1.8": "https://fastly.jsdelivr.net/gh/knative/func@release-1.8/schema/func_yaml-schema.json"
@@ -5248,13 +5269,15 @@
       }
     },
     {
-      "name": "jactionlint",
-      "description": "Configuration file for jactionlint",
+      "name": "arbitre",
+      "description": "Configuration file for arbitre, a linter and local runner for GitHub Actions, formerly jactionlint",
       "fileMatch": [
+        "**/.github/arbitre.yaml",
+        "**/.github/arbitre.yml",
         "**/.github/jactionlint.yaml",
         "**/.github/jactionlint.yml"
       ],
-      "url": "https://fastly.jsdelivr.net/gh/jdx/jactionlint@main/schema/jactionlint-config.json"
+      "url": "https://fastly.jsdelivr.net/gh/jdx/arbitre@main/schema/arbitre-config.json"
     },
     {
       "name": "Jasmine",
@@ -6719,6 +6742,7 @@
       "fileMatch": ["opstruss.yaml"],
       "url": "https://opstruss.github.io/schema/project.json",
       "versions": {
+        "0.1": "https://opstruss.github.io/v0.1/schema/project.json",
         "1.0": "https://opstruss.github.io/v1.0/schema/project.json"
       }
     },
@@ -6728,6 +6752,7 @@
       "fileMatch": ["opstruss.plugin.yaml"],
       "url": "https://opstruss.github.io/schema/plugin.json",
       "versions": {
+        "0.1": "https://opstruss.github.io/v0.1/schema/plugin.json",
         "1.0": "https://opstruss.github.io/v1.0/schema/plugin.json"
       }
     },
@@ -6737,6 +6762,7 @@
       "fileMatch": ["opstruss.catalog.yaml"],
       "url": "https://opstruss.github.io/schema/catalog.json",
       "versions": {
+        "0.1": "https://opstruss.github.io/v0.1/schema/catalog.json",
         "1.0": "https://opstruss.github.io/v1.0/schema/catalog.json"
       }
     },
@@ -6803,6 +6829,12 @@
         "v1.0.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-product-standard@main/schema/odps-json-schema-v1.0.0.json",
         "v0.9.0": "https://fastly.jsdelivr.net/gh/bitol-io/open-data-product-standard@main/schema/odps-json-schema-v0.9.0.json"
       }
+    },
+    {
+      "name": "Open Home Quote Standard (OHQS) v1 Form",
+      "description": "Bilingual (English and Spanish) residential home-project scope form for the Open Home Quote Standard (OHQS v1)",
+      "fileMatch": ["*.ohqs.json", "ohqs.form.json"],
+      "url": "https://www.schemastore.org/ohqs-form-v1.json"
     },
     {
       "name": "Open Observability Results Standard (OORS)",
@@ -7417,6 +7449,12 @@
         "2.8.8": "https://www.schemastore.org/prettierrc-2.8.8.json",
         "3.0.0": "https://www.schemastore.org/prettierrc.json"
       }
+    },
+    {
+      "name": "prifinance-licenses.json",
+      "description": "Licenses of a payment, crypto or investment firm, each with a link to the official register",
+      "fileMatch": ["prifinance-licenses.json"],
+      "url": "https://prifinance.com/registration/licenses-file/schema.json"
     },
     {
       "name": "prisma.yml",
@@ -8319,6 +8357,34 @@
         "v1.99.0": "https://fastly.jsdelivr.net/gh/returntocorp/semgrep-interfaces@v1.99.0/rule_schema_v1.yaml",
         "v1.100.0": "https://fastly.jsdelivr.net/gh/returntocorp/semgrep-interfaces@v1.100.0/rule_schema_v1.yaml"
       }
+    },
+    {
+      "name": "sendforth",
+      "description": "Configuration of the release tool sendforth",
+      "fileMatch": [
+        ".sendforthrc",
+        ".sendforthrc.json",
+        ".sendforthrc.jsonc",
+        ".sendforthrc.yaml",
+        ".sendforthrc.yml",
+        ".sendforthrc.toml",
+        ".sendforth.config.json",
+        ".sendforth.config.jsonc",
+        ".sendforth.config.yaml",
+        ".sendforth.config.yml",
+        ".sendforth.config.toml",
+        "sendforth.config.json",
+        "sendforth.config.jsonc",
+        "sendforth.config.yaml",
+        "sendforth.config.yml",
+        "sendforth.config.toml",
+        "sendforth.json",
+        "sendforth.jsonc",
+        "sendforth.yaml",
+        "sendforth.yml",
+        "sendforth.toml"
+      ],
+      "url": "https://github.com/ExaDev/sendforth/releases/latest/download/sendforth.schema.json"
     },
     {
       "name": "Serenity Code Generator (Sergen)",
@@ -12863,7 +12929,7 @@
       "name": "Qwen Code Settings",
       "description": "Configuration file for Qwen Code",
       "fileMatch": ["**/.qwen/settings.json"],
-      "url": "https://www.schemastore.org/qwen-code-settings.json"
+      "url": "https://fastly.jsdelivr.net/gh/QwenLM/qwen-code@main/packages/vscode-ide-companion/schemas/settings.schema.json"
     },
     {
       "name": "Raid Profile",
@@ -13478,6 +13544,20 @@
       "url": "https://w3id.org/cldif/schema/0.1",
       "versions": {
         "0.1": "https://w3id.org/cldif/schema/0.1"
+      }
+    },
+    {
+      "name": "ZTDS Network Attestation Receipt (NAR v1.0)",
+      "description": "Zero-Trust Data Sanitization (ZTDS RFC v1.0) cryptographic network attestation receipt",
+      "fileMatch": [
+        "ztds-attestation.json",
+        "*.ztds-attestation.json",
+        "ztds-nar.json",
+        "*.ztds-nar.json"
+      ],
+      "url": "https://ztds.ai/schemas/network-attestation/v1.json",
+      "versions": {
+        "1.0": "https://ztds.ai/schemas/network-attestation/v1.json"
       }
     }
   ]
