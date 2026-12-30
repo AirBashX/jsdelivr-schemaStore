@@ -5765,7 +5765,7 @@
     {
       "name": "license-report-config.json",
       "description": "license report tool configuration file",
-      "fileMatch": ["license-report-config.json"],
+      "fileMatch": ["license-report-config.json", ".license-reportrc"],
       "url": "https://www.schemastore.org/license-report-config.json"
     },
     {
@@ -7908,7 +7908,7 @@
     {
       "name": "Replit config",
       "description": "replit.com, a cloud IDE and code runner",
-      "fileMatch": ["replit.toml"],
+      "fileMatch": [".replit", "replit.toml"],
       "url": "https://www.schemastore.org/replit.json"
     },
     {
